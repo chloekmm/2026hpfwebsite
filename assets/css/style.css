@@ -272,3 +272,7 @@ a.card:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(11,31,7
 /* Past events list */
 .events-list li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; align-items: baseline; }
 .events-list time { font-weight: 700; color: var(--blue); font-size: .95rem; }
+
+/* Board headshots */
+.board .card .img { aspect-ratio: 1 / 1; }
+.board .card .img img { width: 100%; height: 100%; object-fit: cover; }
